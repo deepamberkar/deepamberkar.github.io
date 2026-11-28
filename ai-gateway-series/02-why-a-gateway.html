@@ -3,13 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nobody can tell you who spent what</title>
+<title>Nobody can tell you who spent what | Designing an AI Gateway for Enterprises</title>
 <meta name="description" content="Why an AI gateway exists at all: who, how much, what went wrong. One product, two halves.">
+<link rel="canonical" href="https://deepamberkar.github.io/ai-gateway-series/02-why-a-gateway.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Nobody can tell you who spent what">
 <meta property="og:description" content="Why an AI gateway exists at all: who, how much, what went wrong. One product, two halves.">
 <meta property="og:url" content="https://deepamberkar.github.io/ai-gateway-series/02-why-a-gateway.html">
 <meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Nobody can tell you who spent what","description":"Why an AI gateway exists at all: who, how much, what went wrong. One product, two halves.","url":"https://deepamberkar.github.io/ai-gateway-series/02-why-a-gateway.html","mainEntityOfPage":"https://deepamberkar.github.io/ai-gateway-series/02-why-a-gateway.html","inLanguage":"en","author":{"@type":"Person","name":"Deep Amberkar","url":"https://deepamberkar.github.io/","sameAs":["https://www.linkedin.com/in/deep-amberkar-b29a201/"]},"isPartOf":{"@type":"CreativeWorkSeries","name":"Designing an AI Gateway for Enterprises","url":"https://deepamberkar.github.io/ai-gateway-series/index.html"},"datePublished":"2026-09-10","keywords":"AI gateway, cost, governance"}</script>
 <script>
   (() => {
     const root = document.documentElement;
@@ -122,6 +124,10 @@ nav.pn a strong { display: block; font-size: .95rem; line-height: 1.3; color: va
 .review strong { color: var(--cp-text); }
 .fb { display: flex; align-items: center; gap: 12px; margin: 1rem 0; color: var(--cp-text-muted); }
 .connect { margin: -.4rem 0 1rem; font-size: .95rem; color: var(--cp-text-muted); }
+.postmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: -.9rem 0 1.5rem; font-size: .9rem; color: var(--cp-text-soft); }
+.postmeta .tgs { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.postmeta .tg { text-decoration: none; padding: 1px 10px; border-radius: 999px; border: 1px solid var(--cp-border-strong); color: var(--cp-text); font-size: .82rem; }
+.postmeta a.tg:hover, .postmeta a.tg:focus-visible { border-color: var(--cp-accent); color: var(--cp-accent); }
 .fbtn { font: inherit; font-weight: 600; padding: 6px 16px; border-radius: 999px; border: 1px solid var(--cp-accent); background: transparent; color: var(--cp-accent); cursor: pointer; transition: background .15s, color .15s; }
 .fbtn:hover, .fbtn:focus-visible { background: var(--cp-accent); color: var(--cp-accent-fg); }
 .fbtn:disabled { cursor: default; background: var(--cp-accent-soft); color: var(--cp-text); }
@@ -167,6 +173,7 @@ nav.pn a:hover { transform: translateY(-2px); border-color: var(--cp-accent); }
 <button type="button" class="tt" onclick="flipTheme()" aria-label="Dark theme" aria-pressed="false" title="Switch between light and dark"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><p class="kicker"><a href="../index.html" title="Home">Home</a> &middot; <a href="index.html" title="Back to the series index">Designing an AI Gateway for Enterprises</a> &middot; Part 2 of 17</p>
 <h1>Nobody can tell you who spent what</h1>
 <p class="sub">Why AI access needs a front door, and a control room beside it.</p>
+<p class="postmeta"><time datetime="2026-09-10">10 September 2026</time><span class="tgs"><a class="tg" href="tag-ai-gateway.html">AI gateway</a><a class="tg" href="tag-cost.html">cost</a><a class="tg" href="tag-governance.html">governance</a></span></p>
 
 <p>Give a team access to a large language model and the first week goes well. In the second week somebody asks a simple question: <em>who is using this, and how much?</em></p>
 <p>Nobody knows. The keys were shared in a chat. The spend arrives on one invoice. And when a request fails, the user sees an error while you see nothing at all.</p>
