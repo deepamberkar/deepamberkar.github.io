@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://deepamberkar.github.io/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://deepamberkar.github.io/ai-gateway-series/01-claude-in-your-own-cloud.html</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://deepamberkar.github.io/ai-gateway-series/02-why-a-gateway.html</loc><lastmod>2026-09-10</lastmod></url>
   <url><loc>https://deepamberkar.github.io/ai-gateway-series/03-one-endpoint-many-providers.html</loc><lastmod>2026-09-14</lastmod></url>
@@ -33,7 +33,7 @@
   <url><loc>https://deepamberkar.github.io/ai-gateway-series/tag-portal.html</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://deepamberkar.github.io/ai-gateway-series/tag-resilience.html</loc><lastmod>2026-10-19</lastmod></url>
   <url><loc>https://deepamberkar.github.io/ai-gateway-series/tag-security.html</loc><lastmod>2026-09-21</lastmod></url>
-  <url><loc>https://deepamberkar.github.io/archive.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/archive.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/01-drowning-in-telemetry-starving-for-decisions.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/02-one-pattern-many-industries.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/03-three-jobs-three-layers.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -44,12 +44,15 @@
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/08-simulation-as-test-bench.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/09-a-pipeline-not-a-swarm.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/10-let-code-rank-let-ai-explain.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/index.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/11-a-mandatory-quality-gate.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/12-humans-in-the-loop-and-an-audit-trail.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/index.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-ai-agents.html</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-ai-analytics.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-ai-analytics.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-architecture.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-audit.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-data-quality.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-governance.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-governance.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-operations.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-prediction.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://deepamberkar.github.io/telemetry-to-decisions-series/tag-rules.html</loc><lastmod>2026-12-04</lastmod></url>
